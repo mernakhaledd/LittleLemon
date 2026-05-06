@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Little Lemon",
+    "slug": "LittleLemon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.littlelemon.app"
+    },
+    "android": {
+      "package": "com.littlelemon.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to let you set a profile picture."
+        }
+      ]
+    ]
+  }
+}
